@@ -1,5 +1,5 @@
 context:
-  version: "0.6.0"
+  version: "0.6.1"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyhs3/pyhs3-${{ version }}.tar.gz
-  sha256: f082a914463ad5f11202981343fecca6c6a787f686362471e0ac534f1bfe15fd
+  sha256: e3b7ead1c387daf1aeeebbd6e917072826ac5b994e61c776f472fb613eeabe27
 
 build:
   noarch: python
